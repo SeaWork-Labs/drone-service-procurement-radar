@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "无人机服务招投标商机雷达"
+display_name_en: "Drone Service Procurement Radar"
+short_description: "查询无人机航测、巡检监测、应急、飞防、影像建模及运营服务商机"
+description: "查询无人机作业服务招采线索，按飞行作业、数据采集或成果交付证据区分直接命中、待核验候选与纯设备、配件电池、反无人机、机库土建、单纯培训及泛测绘遥感噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $drone-service-procurement-radar 查询无人机服务商机，并保留作业场景、飞行范围、载荷、精度、成果、审批安全和验收要求的核验状态。"
+examples_zh:
+  - "查全国近30天无人机服务项目，先看第1页。"
+  - "查广东无人机航测、巡检、应急监测和影像建模服务商机。"
+  - "分析近6个月无人机服务中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide drone service opportunities from the past 30 days, starting with page one."
+  - "Find drone surveying, inspection, emergency monitoring and imagery modeling service opportunities in Guangdong."
+  - "Analyze six months of drone service awards and state the sample and amount basis."
+interface:
+  display_name: "无人机服务招投标商机雷达"
+  short_description: "查询无人机航测、巡检监测、应急、飞防、影像建模及运营服务商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $drone-service-procurement-radar 查询无人机服务商机。"
